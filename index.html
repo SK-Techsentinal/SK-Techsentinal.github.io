@@ -310,8 +310,11 @@
   .stat-1 { bottom: -20px; left: -50px; }
   .stat-2 { top: 30px; right: -60px; }
 
-  /* Decorative bg element */
-  .hero-bg-text {
+  /* Decorative bg element.
+     Drawn with CSS, not page text, so accessibility checks skip this decoration */
+  .hero::after {
+    content: 'SK';
+    content: 'SK' / ''; /* empty alt text so screen readers skip it */
     position: absolute;
     right: -2rem;
     bottom: 15vh;
@@ -407,7 +410,7 @@
     background: rgba(184,134,11,0.04);
   }
 
-  .value-card h4 {
+  .value-card h3 {
     font-family: 'DM Mono', monospace;
     font-size: 0.65rem;
     letter-spacing: 0.15em;
@@ -440,7 +443,7 @@
     margin-top: 3rem;
   }
 
-  .skill-group h4 {
+  .skill-group h3 {
     font-family: 'DM Mono', monospace;
     font-size: 0.65rem;
     letter-spacing: 0.2em;
@@ -558,7 +561,7 @@
     background: #fff;
   }
 
-  .detail-block h5 {
+  .detail-block h4 {
     font-family: 'DM Mono', monospace;
     font-size: 0.6rem;
     letter-spacing: 0.18em;
@@ -809,7 +812,6 @@
     </div>
   </div>
 
-  <div class="hero-bg-text" aria-hidden="true">SK</div>
 </section>
 
 <div class="divider"></div>
@@ -832,15 +834,15 @@
 
     <div class="about-sidebar">
       <div class="value-card reveal">
-        <h4>Client-First Mindset</h4>
+        <h3>Client-First Mindset</h3>
         <p>Every line of code is written with the end user in mind — fast, clear, and purposeful interfaces that solve real problems.</p>
       </div>
       <div class="value-card reveal">
-        <h4>Ethical Standards</h4>
+        <h3>Ethical Standards</h3>
         <p>Transparent communication and integrity underpin every project, from code reviews to stakeholder updates — a non-negotiable in regulated environments.</p>
       </div>
       <div class="value-card reveal">
-        <h4>Continuous Learning</h4>
+        <h3>Continuous Learning</h3>
         <p>Achieved a 92% distinction through disciplined self-improvement. Always upskilling, always shipping.</p>
       </div>
     </div>
@@ -856,7 +858,7 @@
 
   <div class="skills-grid">
     <div class="skill-group reveal">
-      <h4>Languages &amp; Frameworks</h4>
+      <h3>Languages &amp; Frameworks</h3>
       <div class="skill-item"><span class="skill-dot"></span>JavaScript (ES6+)</div>
       <div class="skill-item"><span class="skill-dot"></span>Node.js</div>
       <div class="skill-item"><span class="skill-dot"></span>RESTful API Design</div>
@@ -864,7 +866,7 @@
     </div>
 
     <div class="skill-group reveal">
-      <h4>Tools &amp; Infrastructure</h4>
+      <h3>Tools &amp; Infrastructure</h3>
       <div class="skill-item"><span class="skill-dot"></span>Git &amp; Version Control</div>
       <div class="skill-item"><span class="skill-dot"></span>Docker / Kubernetes</div>
       <div class="skill-item"><span class="skill-dot"></span>Linux</div>
@@ -872,7 +874,7 @@
     </div>
 
     <div class="skill-group reveal">
-      <h4>Leadership &amp; Methodology</h4>
+      <h3>Leadership &amp; Methodology</h3>
       <div class="skill-item"><span class="skill-dot"></span>Agile / SDLC Management</div>
       <div class="skill-item"><span class="skill-dot"></span>Cross-functional Team Leadership</div>
       <div class="skill-item"><span class="skill-dot"></span>Strategic Planning</div>
@@ -900,12 +902,12 @@
 
     <div class="project-details">
       <div class="detail-block">
-        <h5>The Problem</h5>
+        <h4>The Problem</h4>
         <p>Recruitment friction makes it difficult for candidates to find relevant roles quickly, creating costly delays for both applicants and hiring teams.</p>
       </div>
 
       <div class="detail-block">
-        <h5>The Solution</h5>
+        <h4>The Solution</h4>
         <p>Developed a full-stack platform focused on speed and simplicity. Managed the entire Software Development Lifecycle — from designing the database schema through to cloud deployment.</p>
       </div>
 
@@ -936,7 +938,7 @@
   </div>
   <div class="project-details">
     <div class="detail-block">
-      <h5>The Project</h5>
+      <h4>The Project</h4>
       <p>An interactive Avengers S.H.I.E.L.D. personnel database 
          featuring live search, filtering, animated stat bars, 
          and full operative profiles for 12 Marvel heroes.</p>
@@ -967,7 +969,7 @@
   </div>
   <div class="project-details">
     <div class="detail-block">
-      <h5>The Project</h5>
+      <h4>The Project</h4>
       <p>A full zoo management web app with 6 habitat zones, 
          12 animal profiles, interactive map, ticket pricing, 
          live search, and animated modal pop-ups.</p>
