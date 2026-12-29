@@ -7,7 +7,7 @@ I am a **Full-Stack Developer** and **Strategic Team Leader** with a **92% Disti
 
 ### 💼 Career Snapshot
 - **Total Development Impact:** 807+ FreeCodeCamp tasks completed.
-- **Academic Achievement:** 92% Distinction (Software Development NQF 5).
+- **Academic Achievement:** 92% Distinction (Full Stack Development, FNB App Academy).
 - **Leadership:** 4 years managing high-pressure operational teams (Retail/Hygiene).
 - **Key Focus:** RESTful API Design, DOM Manipulation, and SDLC Management.
 
@@ -29,12 +29,7 @@ I am a **Full-Stack Developer** and **Strategic Team Leader** with a **92% Disti
 * **Impact:** Optimized data processing speeds, earning a 92% distinction at FNB App Academy.
 * **Tech:** Node.js, RESTful API, Cloud Hosting, Git.
 
-#### 2. S.H.I.E.L.D. Personnel Database (Interactive Web App)
-* **The Project:** A dynamic Avengers database featuring live search, filtering, and animated stat bars for 12 operative profiles.
-* **Key Focus:** Advanced DOM Manipulation and dynamic JavaScript rendering.
-* **Tech:** HTML5, CSS3, Vanilla JavaScript.
-
-#### 3. Pine City Zoo (Interactive UX)
+#### 2. Pine City Zoo (Interactive UX)
 * **The Project:** A modern, high-performance web experience featuring scroll-triggered animations.
 * **Key Focus:** Utilizing the **Intersection Observer API** for optimized browser performance and smooth user interaction.
 * **Tech:** HTML5, CSS3, JavaScript.
