@@ -775,9 +775,26 @@
 
     .hero-left { padding-right: 0; padding-bottom: 3rem; }
 
-    .hero-right {
-      display: none;
+    /* Photo follows the buttons on narrow screens */
+    .hero { min-height: 0; }
+    .hero-left { padding-bottom: 2.5rem; }
+    .hero-right { padding: 24px 0 1rem; }
+    .hero-graphic {
+      width: min(280px, 100%);
+      height: auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.25rem 0.75rem;
     }
+    .hero-photo-placeholder {
+      grid-column: 1 / -1;
+      height: auto;
+      aspect-ratio: 340 / 420;
+      padding: 1.5rem;
+    }
+    .hero-photo-placeholder img { min-height: 0; }
+    /* Stat cards sit under the photo so they never cover it */
+    .stat-card { position: static; min-width: 0; }
 
     section { padding: 4rem 1.5rem; }
     .divider { margin: 0 1.5rem; width: calc(100% - 3rem); }
