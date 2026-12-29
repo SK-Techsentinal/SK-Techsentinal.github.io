@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Pine City Zoo</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -1254,6 +1256,11 @@ function getConservationBar(s){
   `).join('');
 }
 
+// Escape typed text before it goes into innerHTML
+function escapeHtml(t) {
+  return String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
 function renderAnimals(){
   const q = document.getElementById('animalSearch').value.toLowerCase();
   const grid = document.getElementById('animalsGrid');
@@ -1284,7 +1291,7 @@ function renderAnimals(){
     </div>
   `).join('') : `<div style="grid-column:1/-1;text-align:center;padding:3rem;color:var(--muted);">
     <div style="font-size:3rem;margin-bottom:1rem;">🔍</div>
-    <p style="font-size:1.1rem;font-weight:600;">No animals found for "<strong>${q || animalFilter}</strong>"</p>
+    <p style="font-size:1.1rem;font-weight:600;">No animals found for "<strong>${escapeHtml(q || animalFilter)}</strong>"</p>
   </div>`;
 }
 
