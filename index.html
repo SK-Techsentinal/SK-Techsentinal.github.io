@@ -72,6 +72,13 @@
     text-decoration: none;
   }
 
+  .nav-brand {
+    margin-left: 0.75rem;
+    padding-left: 0.75rem;
+    border-left: 1px solid var(--line);
+    color: var(--ink);
+  }
+
   .nav-links {
     display: flex;
     gap: 2.5rem;
@@ -122,9 +129,9 @@
 
   .hero-name {
     font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(3.5rem, 7vw, 6rem);
+    font-size: clamp(2.75rem, 5.5vw, 5rem);
     font-weight: 300;
-    line-height: 1;
+    line-height: 1.05;
     letter-spacing: -0.01em;
     color: var(--ink);
     margin-bottom: 0.2rem;
@@ -424,6 +431,27 @@
     color: var(--muted);
     line-height: 1.6;
   }
+
+  /* ── SERVICES ── */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .free-check { margin-top: 2rem; }
+
+  .free-check h3 {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold-text);
+    margin-bottom: 0.35rem;
+  }
+
+  .free-check .achievement-text { font-size: 0.95rem; color: var(--slate); }
 
   /* ── SKILLS ── */
   #skills {
@@ -755,6 +783,7 @@
     .divider { margin: 0 1.5rem; width: calc(100% - 3rem); }
 
     .about-grid,
+    .services-grid,
     .skills-grid,
     .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
 
@@ -769,8 +798,9 @@
 
 <!-- NAV -->
 <nav>
-  <a class="nav-logo" href="#">SK</a>
+  <a class="nav-logo" href="#">SK<span class="nav-brand">SK Techsentinal</span></a>
   <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#projects">Projects</a></li>
@@ -783,13 +813,13 @@
 <!-- HERO -->
 <section class="hero" style="padding-top:80px">
   <div class="hero-left">
-    <p class="hero-eyebrow">Portfolio · Full-Stack Engineer</p>
-    <h1 class="hero-name">Suleiman<br><span>Kaldine</span></h1>
-    <p class="hero-title">Full-Stack Software Engineer<br>&amp; Strategic Team Leader</p>
+    <p class="hero-eyebrow">SK Techsentinal · Johannesburg</p>
+    <h1 class="hero-name">Websites that work <span>and stay secure</span></h1>
+    <p class="hero-title">I'm Suleiman Kaldine, a full-stack developer. I build, fix and protect websites for small businesses.</p>
     <div class="hero-tag">92% Distinction — FNB App Academy</div>
     <div class="hero-ctas">
-      <a href="#projects" class="btn-primary">View My Projects</a>
-      <a href="#contact" class="btn-secondary">Download CV</a>
+      <a href="#contact" class="btn-primary">Get a free website check</a>
+      <a href="#projects" class="btn-secondary">View my projects</a>
     </div>
   </div>
 
@@ -812,6 +842,35 @@
     </div>
   </div>
 
+</section>
+
+<div class="divider"></div>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2 class="section-label reveal">Services</h2>
+
+  <div class="services-grid">
+    <div class="value-card reveal">
+      <h3>Security health check</h3>
+      <p>A review of your website's public security settings, with a one-page report and clear fixes.</p>
+    </div>
+    <div class="value-card reveal">
+      <h3>Maintenance and fixes</h3>
+      <p>Errors, bugs and broken layouts repaired, and your site kept up to date.</p>
+    </div>
+    <div class="value-card reveal">
+      <h3>Web development</h3>
+      <p>Websites and web apps built around how your business works.</p>
+    </div>
+  </div>
+
+  <div class="achievement-bar free-check reveal">
+    <div>
+      <h3>Free check</h3>
+      <p class="achievement-text">Your first website health check is free for the first 5 businesses. I only check sites with the owner's permission.</p>
+    </div>
+  </div>
 </section>
 
 <div class="divider"></div>
@@ -997,8 +1056,7 @@
       <p class="section-label reveal">Contact</p>
       <h2 class="section-title reveal">Let's build<br>something <em>great</em>.</h2>
       <p class="contact-intro reveal">
-        Open to <em>full-stack engineering</em> and team-leadership roles.<br>
-        Available for immediate interview.
+        Tell me your website address and what's bothering you.
       </p>
       <div class="relocation-note reveal">
         ◆ Based in Johannesburg · Open to Randburg
