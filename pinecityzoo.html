@@ -759,13 +759,17 @@ footer{
   .hero{padding:80px 1.2rem 3rem;}
   .zones-grid{grid-template-columns:1fr;}
   .modal-grid{grid-template-columns:1fr;}
+  .zoo-map{padding:1.25rem;}
   .map-grid{
-    grid-template-columns:repeat(3,1fr);
-    grid-template-rows:auto;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-template-rows:none;
+    grid-auto-rows:minmax(100px,auto);
   }
-  .mz-safari,.mz-jungle,.mz-arctic,.mz-savanna,.mz-aquatic,.mz-aviary{
+  .mz-safari,.mz-jungle,.mz-arctic,.mz-savanna,.mz-aquatic,.mz-aviary,.mz-food,.mz-shop{
     grid-column:auto;grid-row:auto;
   }
+  .mz-food,.mz-shop{order:1;}
+  .mz-entrance{grid-column:1/-1;grid-row:auto;order:2;}
   .footer-inner{grid-template-columns:1fr;}
 }
 </style>
