@@ -43,5 +43,5 @@ I am a **Full-Stack Developer** and **Strategic Team Leader** with a **92% Disti
 ---
 
 ### 📫 Connect with Me
-- **Email:** Suleimankaldine.sk@gmail.com
+- **Email:** info@sk-techsentinal.xyz
 - **Location:** Johannesburg
